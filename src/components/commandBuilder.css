@@ -1,0 +1,30 @@
+.command-builder {
+  max-width: 80rem;
+  margin: 40px auto;
+
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.09);
+}
+
+.command-header {
+  padding: 2rem;
+}
+.command-header h2 {
+  text-align: center;
+}
+.command-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+  margin: 0 auto;
+  gap: 25px;
+  padding: 2rem;
+
+  max-width: 90rem;
+}
+.command-header p {
+  text-align: center;
+}

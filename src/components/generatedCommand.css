@@ -1,0 +1,29 @@
+.generated-box {
+  margin-top: 40px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+.generated-box h3 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.sub {
+  margin: 0 0 15px;
+  color: #666;
+  font-size: 13px;
+}
+.terminal {
+  background: #0f1117;
+  color: #00e676;
+  padding: 15px;
+  border-radius: 8px;
+  font-family: "Fira Code", monospace;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+}
